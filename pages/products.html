@@ -1,0 +1,26 @@
+<section class="info-card">
+  <div class="section-title">
+    <h1>Products</h1>
+    <span id="product-count">0 items</span>
+  </div>
+  <div class="filters" aria-label="Product filters">
+    <input id="search-field" type="search" placeholder="Search products" />
+    <select id="category-filter">
+      <option value="All">All Categories</option>
+    </select>
+    <select id="price-filter">
+      <option value="All">Any Price</option>
+      <option value="under-100">Under $100</option>
+      <option value="100-300">$100 – $300</option>
+      <option value="300-plus">$300+</option>
+    </select>
+    <select id="sort-filter">
+      <option value="featured">Featured</option>
+      <option value="price-asc">Price Low to High</option>
+      <option value="price-desc">Price High to Low</option>
+      <option value="rating">Highest Rating</option>
+      <option value="newest">Newest</option>
+    </select>
+  </div>
+  <div id="product-grid" class="product-grid"></div>
+</section>
